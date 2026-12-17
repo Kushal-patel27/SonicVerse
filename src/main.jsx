@@ -1,5 +1,6 @@
 ﻿import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import {
   BrowserRouter,
   Routes,
@@ -182,6 +183,7 @@ createRoot(document.getElementById("root")).render(
   <BrowserRouter>
     <Store>
       <Layout />
+      <SpeedInsights />
     </Store>
   </BrowserRouter>,
 );
